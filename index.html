@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Backpack</title>
+    <link rel="icon" href="assets/icon_leather.png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="view" role="group" aria-label="View">
+      <button class="t" id="quest" aria-pressed="false">Quest in progress</button>
+      <button class="t" id="reset">Reset</button>
+      <button class="t" data-zoom="1">1x</button><button class="t" data-zoom="1.5">1.5x</button
+      ><button class="t" data-zoom="2">2x</button><button class="t" data-zoom="2.5">2.5x</button
+      ><button class="t" data-zoom="3">3x</button>
+    </div>
+    <main id="stage">
+      <canvas id="screen" width="870" height="410" aria-label="Backpack"></canvas>
+    </main>
+    <div id="errors" role="alert"></div>
+    <script src="data.js"></script>
+    <script src="engine.js"></script>
+    <script src="backpack.js"></script>
+    <script src="challenges.js"></script>
+    <script src="fishopedia.js"></script>
+    <script src="journal.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
